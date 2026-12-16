@@ -198,13 +198,13 @@ languagebind = [
     "datasets>=3.3.0,<5.0.0",
 ]
 gme = ["transformers<4.52.0"]
-imagebind = ["imagebind-unofficial>=0.1.0", "soundfile>=0.13.1", "einops>=0.8.0", "setuptools<81"]  # imagebind imports pkg_resources
+imagebind = ["imagebind-unofficial>=0.1.0", "soundfile>=0.13.1", "einops>=0.8.0", "setuptools<85"]  # imagebind imports pkg_resources
 speecht5 = ["sentencepiece>=0.2.0"]
 seamless-m4t = ["sentencepiece>=0.2.0", "protobuf>=3.0.0"]
 audio-flamingo-3 = ["accelerate>=0.26.0"]
 bidirlm-omni = ["librosa>=0.10.0"]
 # ViCLIP remote code; setuptools<81 for its `from pkg_resources import packaging`
-viclip = ["einops>=0.8.0", "timm>=1.0.15,<1.1.0", "ftfy>=6.0", "regex", "fvcore", "setuptools<81", "transformers<5"]
+viclip = ["einops>=0.8.0", "timm>=1.0.15,<1.1.0", "ftfy>=6.0", "regex", "fvcore", "setuptools<85", "transformers<5"]
 
 [dependency-groups]
 lint = [
